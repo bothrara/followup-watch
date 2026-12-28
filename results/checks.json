@@ -1,0 +1,22 @@
+{
+ "false alarms on correct readings": [
+  12,
+  231
+ ],
+ "wrong interval": [
+  228,
+  231
+ ],
+ "wrong scan type": [
+  231,
+  231
+ ],
+ "invented quote": [
+  231,
+  231
+ ],
+ "quote from another sentence": [
+  231,
+  231
+ ]
+}

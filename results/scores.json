@@ -1,0 +1,94 @@
+{
+ "patterns": {
+  "cases": 299,
+  "patients_right": 164,
+  "overdue_true": 94,
+  "found": 60,
+  "missed": 34,
+  "false_alarms": 48,
+  "recall": 0.638,
+  "precision": 0.556,
+  "by_kind": {
+   "addendum_cancel": "0/30",
+   "addendum_change": "21/24",
+   "conditional": "24/26",
+   "mixed": "22/26",
+   "none": "19/19",
+   "plain": "41/52",
+   "range": "22/24",
+   "resolved": "0/35",
+   "split": "0/47",
+   "two": "15/16"
+  },
+  "calls_per_patient": 0.0
+ },
+ "one call": {
+  "cases": 299,
+  "patients_right": 254,
+  "overdue_true": 94,
+  "found": 92,
+  "missed": 2,
+  "false_alarms": 40,
+  "recall": 0.979,
+  "precision": 0.697,
+  "by_kind": {
+   "addendum_cancel": "30/30",
+   "addendum_change": "17/24",
+   "conditional": "23/26",
+   "mixed": "20/26",
+   "none": "19/19",
+   "plain": "42/52",
+   "range": "20/24",
+   "resolved": "35/35",
+   "split": "42/47",
+   "two": "6/16"
+  },
+  "calls_per_patient": 1.0
+ },
+ "reader": {
+  "cases": 299,
+  "patients_right": 299,
+  "overdue_true": 94,
+  "found": 94,
+  "missed": 0,
+  "false_alarms": 0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "by_kind": {
+   "addendum_cancel": "30/30",
+   "addendum_change": "24/24",
+   "conditional": "26/26",
+   "mixed": "26/26",
+   "none": "19/19",
+   "plain": "52/52",
+   "range": "24/24",
+   "resolved": "35/35",
+   "split": "47/47",
+   "two": "16/16"
+  },
+  "calls_per_patient": 1.0
+ },
+ "agent": {
+  "cases": 299,
+  "patients_right": 299,
+  "overdue_true": 94,
+  "found": 94,
+  "missed": 0,
+  "false_alarms": 0,
+  "recall": 1.0,
+  "precision": 1.0,
+  "by_kind": {
+   "addendum_cancel": "30/30",
+   "addendum_change": "24/24",
+   "conditional": "26/26",
+   "mixed": "26/26",
+   "none": "19/19",
+   "plain": "52/52",
+   "range": "24/24",
+   "resolved": "35/35",
+   "split": "47/47",
+   "two": "16/16"
+  },
+  "calls_per_patient": 1.07
+ }
+}
